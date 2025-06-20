@@ -10,3 +10,18 @@ so YARA **the open source software** is a library that you can use to pattern ma
 # The Plan
 
 At the start we were planning to use YARA libc and integrate it in our rust code, but integrating a c library in rust cause a lot of complexity. Thankfully for us VirusTotal has been rewriting its yaralib in Rust, the reason for that being better security and faster analysis speed. So now our project doesn't integrate any c and is written entirely in Rust.
+
+# Technical details
+
+### YARA rules structure
+
+### How we scan your computer
+
+### where are we getting our rules ?
+
+As writing yara rules takes a lot of knowledge in binary patterns and malware in general, we as an application not focused entirely on malware detection we leave writing these rules to the malware researchers.
+
+We have a few sources where we take our rules one of those is ... from ...
+
+
+
