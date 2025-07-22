@@ -32,7 +32,10 @@ Information in the metadata field depends on what standard the one who created t
 * `description` information about the purpose of the rule (sometimes just the name of the malware it was made for).
 * `date` denotes the creation date of the rule and should be in the format YYYY-MM-DD.
 * `reference` link to a report, source code repository, website, private report name, identifier, or a short description of the source from which the rule was derived. Can also serve to reference the malware.
-* `author` author, group, or organization that composed or released the rule.
+* `author` author, group, or organization that composed or released the rule.  
+
+
+The name of the rule is also an important information, as it is oftentimes the first and only information the user see about the rule. As such it is a good practice to include information in the form of tags in the name of the rule. For example you could use _MacOS to detail that the malware operates on mac. A list of the most common tags can be found here: <https://github.com/Neo23x0/YARA-Style-Guide>
 
 ## How we scan your computer
 
