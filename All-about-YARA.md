@@ -9,19 +9,41 @@ so YARA **the open source software** is a library that you can use to pattern ma
 
 # The Plan
 
-At the start we were planning to use YARA libc and integrate it in our rust code, but integrating a c library in rust cause a lot of complexity. Thankfully for us VirusTotal has been rewriting its yaralib in Rust, the reason for that being better security and faster analysis speed. So now our project doesn't integrate any c and is written entirely in Rust.
+At the start we were planning to use YARA libc and integrate it in our rust code, but integrating a c library in rust cause more complexity and lose a bit of performance. Thankfully for us VirusTotal has been rewriting its yaralib in Rust, the reason for that being better security and faster analysis speed. So now our project doesn't integrate any c and is written entirely in Rust.
 
 # Technical details
 
-### YARA rules structure
+## YARA rules structure
 
-### How we scan your computer
+YARA rules are composed of 3 sections:
+- `strings` string or bytes array defining the pattern to look out for.
+- `conditions` a set of conditions to define the behavior of the rule.
+- `metadata` diverse information about the rule.
 
-### where are we getting our rules ?
+### Strings
 
-As writing yara rules takes a lot of knowledge in binary patterns and malware in general, we as an application not focused entirely on malware detection we leave writing these rules to the malware researchers.
 
-We have a few sources where we take our rules one of those is ... from ...
+### Conditions
+
+
+### Metadata
+
+Information in the metadata field depends on what standard the one who created the rule follows, the following are the most common metadata you can find on almost every rule:
+* `description` information about the purpose of the rule (sometimes just the name of the malware it was made for).
+* `date` denotes the creation date of the rule and should be in the format YYYY-MM-DD.
+* `reference` link to a report, source code repository, website, private report name, identifier, or a short description of the source from which the rule was derived. Can also serve to reference the malware.
+* `author` author, group, or organization that composed or released the rule.
+
+## How we scan your computer
+
+## where are we getting our rules ?
+
+As writing yara rules takes a lot of knowledge in binary patterns and malware in general, we as an application not entirely focused on malware detection, leave writing these rules to actual malware researchers.
+
+the majority of our rules are taken from those sources:
+* link 1
+* link 2
+* link 3
 
 
 
