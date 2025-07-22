@@ -16,12 +16,22 @@ At the start we were planning to use YARA libc and integrate it in our rust code
 ## YARA rules structure
 
 YARA rules are composed of 3 sections:
-- `strings` string or bytes array defining the pattern to look out for.
+- `strings` string or byte array defining the pattern to look out for.
 - `conditions` a set of conditions to define the behavior of the rule.
 - `metadata` diverse information about the rule.
 
 ### Strings
 
+The main component are the strings, they can be plain ascii string or byte arrays they are defined like a variable in php `$x = ...`.
+
+example:  
+```
+strings:
+    $s1 = "example string"
+    $s2 = 02 24 58 64 28 85 95
+```
+
+Those strings are patterns that you can find in the malicious code you are trying to find.
 
 ### Conditions
 
