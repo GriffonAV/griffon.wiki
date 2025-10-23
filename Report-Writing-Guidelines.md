@@ -1,4 +1,7 @@
-# naming convention
+# Language
+All reports should be written in english ?
+
+# Naming convention
 format: `year-month-day_TYPE_number_subject`  
 example: `2025‐10‐22_TECH_001_libyara`
 
@@ -9,7 +12,7 @@ The accepted types are the following:
 - BUGR - bug report, report on a specific bug and its implication
 - VEIL - report on an technology watch
 
-# header
+# Header
 
 ### first line  
 format: `> repport n°xxx | year-month-day`  
@@ -19,16 +22,16 @@ example: `> repport n°001 | 2025-10-22`
 format: should reflect the content of the post  
 example: `Shift from the "yara" library to the "yara-x" library`  
 
-# body
+# Body
 
-most of the reports will follow the same structure except for PERF and some VEIL
+Most of the reports will follow the same structure except for PERF and some VEIL
 
 The body should be divided in 3 parts:
 * the context
 * what happened
 * the reaction
 
-# footer
+# Footer
 
 ### full names of the ones who made the report
 format: `Written by: name | name | name`  
