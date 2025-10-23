@@ -36,3 +36,13 @@ The body should be divided in 3 parts:
 ### full names of the ones who made the report
 format: `Written by: name | name | name`  
 example: `Written by: Raphaël Mabille | Alexis Boitel`
+
+# Special case
+
+### Performance report
+
+To be defined
+
+### Technical watch report
+
+To be defined
