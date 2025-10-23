@@ -1,6 +1,21 @@
+# Workflow example
+Context : You want to create a new feature / fix a bug  
+Step 1 : create a new branch from dev named after what you want to do ex: `feat/static_analysys/support_for_large_files`  
+Step 2 : when the feature is implemented create a pull request to dev  
+Step 3 : ask for somebody to review your pull request  
+Step 4 : when your pr is approved take a look at the result of the github actions and advise what to do next
+
+# Commit Norm
+Commits should follow the [git karma norm](https://karma-runner.github.io/6.4/dev/git-commit-msg.html).   
+In the context of this project scope can be defined as what part of the project the commit is for:
+* static analysys
+* dynamic analysys
+* gui
+* ...
+
 # main
 ### purpose :
-production branch, represent the latest stable version of the project.  
+Production branch, represent the latest stable version of the project.  
 ### workflow :
 Every change to main should come with a version release.  
 ### commit policy : 
@@ -9,6 +24,8 @@ No commits should ever be made on main.
 * Integration test => blocking
 * Performance test => blocking
 * Security => blocking
+### pull-request restrcitions
+2 reviews are required to validate a pr to main
 
 # dev
 ### purpose :
@@ -21,14 +38,16 @@ Commits on dev should be avoided as much as possible prefer making a feature or 
 * Coding style => blocking
 * Compilation => blocking
 * Security => not blocking
+### pull-request restrcitions
+1 review is required to validate a pr to dev
 
 # feature / fix
 ### purpose :
-used to create or fix a feature.
+Used to create or fix a feature.
 ### workflow :
-a branch should only contain one feature or fix, don't hesitate to create a lot of branches.
+A branch should only contain one feature or fix, don't hesitate to create a lot of branches.
 ### commit policy : 
-commits should follow the [git karma norm](https://karma-runner.github.io/6.4/dev/git-commit-msg.html) 
+Commits should follow the [git karma norm](https://karma-runner.github.io/6.4/dev/git-commit-msg.html) 
 ### CI/CD : 
 * Coding style => not blocking
 
@@ -37,8 +56,6 @@ commits should follow the [git karma norm](https://karma-runner.github.io/6.4/de
 Used to patch a breaking bug or security issue on main.
 ### workflow :  
 When the fix is done, main should be merged into dev. This is the only time when main in merged into another branch.
-### commit policy : 
-commits should follow the [git karma norm](https://karma-runner.github.io/6.4/dev/git-commit-msg.html) 
 ### CI/CD (manual trigger before merging with main): 
 * Coding style
 * Compilation
@@ -46,6 +63,6 @@ commits should follow the [git karma norm](https://karma-runner.github.io/6.4/de
 
 # Branch naming convention
 
-when creating a new branch the name should be as follow :   
-`<branch_type>/<subject>/<issue number>`  
+When creating a new branch the name should be as follow :   
+`<branch_type>/<scope>/<feature>`  
 
