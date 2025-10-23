@@ -1,5 +1,5 @@
 # naming convention
-format: `year-month-day_TYPE_number_subject`
+format: `year-month-day_TYPE_number_subject`  
 example: `2025‐10‐22_TECH_001_libyara`
 
 The accepted types are the following:
@@ -31,5 +31,5 @@ The body should be divided in 3 parts:
 # footer
 
 ### full names of the ones who made the report
-format: `Written by: name | name | name`
+format: `Written by: name | name | name`  
 example: `Written by: Raphaël Mabille | Alexis Boitel`
