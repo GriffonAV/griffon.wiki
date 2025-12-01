@@ -21,3 +21,27 @@ This question triggered two necessary research topics :
 Now that we know that triage can be useful we need to determine in which case it really is. For that we need to differentiate between how malware operate, the category I want to expose is as I like to call them the "Weaponized documents".
 
 Those type of malware are tempered documents such as PDF made to exploit a flaw in a specific software that reads those documents. As such they want to be opened as they are by the user, so transforming its type to hide itself wouldn't be effective.
+
+
+## The advantages of doing a triage
+
+### Different file types require different parsing logic
+
+* YARA rules often depend on specific file structures (e.g., PE headers, PDF objects, Office streams).
+* Applying the wrong rule to the wrong file type can cause false positives or rule failures.
+* Some modules (like pe or elf) only work correctly when the file is of the expected type.
+* Triage ensures rules are applied only where they make sense.
+
+### Performance optimization
+
+* Running all YARA rules on all files is slow and resource-heavy.
+* File triage allows the engine to route only relevant rules to each file type.
+* Reduces CPU and memory usage during scanning.
+* Improves overall scan speed and reduces system impact.
+
+### Allows preprocessing before YARA scanning
+
+* Certain file types benefit from extraction or unpacking (e.g., unzip archives, unpack binaries, extract macros).
+* Preprocessing reveals hidden or obfuscated malicious content.
+* YARA scanning is more effective when scanning normalized or decompressed data.
+* Increases detection accuracy by scanning the real payload rather than raw containers.
