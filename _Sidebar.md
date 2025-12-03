@@ -1,7 +1,6 @@
 ## Reports
-[TECH_001_libyara](https://github.com/GriffonAV/GriffonAV/wiki/2025%E2%80%9010%E2%80%9022_TECH_001_libyara)
-[ORGA_002_consta](https://github.com/GriffonAV/GriffonAV/wiki/2025%E2%80%9010%E2%80%9023_ORGA_002_consta)
-[TECH_003_fileTriage](https://github.com/GriffonAV/GriffonAV/wiki/2025%E2%80%9011%E2%80%9011_TECH_003_fileTriage)
+[[2025‐10‐22_TECH_001_libyara]]  
+[[2025‐10‐23_ORGA_002_consta]] 
+[[2025‐11‐11_TECH_003_fileTriage]] 
 
 ## Organisation
-[Branch Managment](https://github.com/GriffonAV/GriffonAV/wiki/Branch-Managment)
