@@ -7,9 +7,10 @@ They were created by Victor Álvarez when he was working at VirusTotal a google 
 
 so YARA **the open source software** is a library that you can use to pattern matched rules with data. It is written in C and has a variety of API to handle C++ and other language implementation.
 
-# The Plan
+# What we use
 
-At the start we were planning to use YARA libc and integrate it in our rust code, but integrating a c library in rust cause more complexity and lose a bit of performance. Thankfully for us VirusTotal has been rewriting its yaralib in Rust, the reason for that being better security and faster analysis speed. So now our project doesn't integrate any c and is written entirely in Rust.
+At the start we were planning to use YARA libc and integrate it in our rust code, but integrating a c library in rust cause more complexity and lose a bit of performance.  
+So we decided to integrate [yara-x](https://github.com/VirusTotal/yara-x) instead, which is a rust rewrite of the original c yara library.
 
 # Technical details
 
