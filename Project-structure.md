@@ -1,3 +1,4 @@
+```
 GriffonAV/
 │
 ├── core/                            # Core Antivirus Service (Daemon)
@@ -123,3 +124,5 @@ griffon/
 │   └── ...
 ├── Cargo.toml             # Workspace root
 ├── Cargo.lock
+
+```
