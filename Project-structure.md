@@ -1,4 +1,4 @@
-griffon/
+```griffon/
 ├── cli/          # griffon-cli: command-line interface (Rust)
 ├── daemon/       # Background daemon
 │   ├── daemon_core/     # Core daemon logic
@@ -19,4 +19,4 @@ griffon/
 ├── docs/         # Manifest/TOML developer documentation
 ├── scripts/      # Packaging scripts (used to build the .deb / .rpm)
 ├── justfile      # Dev command shortcuts (run-daemon, run-gui, run-cli, update-plugins, ...)
-└── Cargo.toml    # Workspace root
+└── Cargo.toml    # Workspace root```
